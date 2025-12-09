@@ -454,9 +454,9 @@ function App() {
                 opportunities. Let's discuss how I can help your business.
               </p>
               <div className="contact-links">
-                <a href="mailto:pavan_2004it@hotmail.com" className="contact-link">
+                <a href="mailto:pavan@prag-matic.com" className="contact-link">
                   <Mail size={20} />
-                  <span>pavan_2004it@hotmail.com</span>
+                  <span>pavan@prag-matic.com</span>
                 </a>
                 <a href="tel:+919591155775" className="contact-link">
                   <Phone size={20} />
@@ -482,7 +482,7 @@ function App() {
                 Whether you need AI automation, full-stack development, or cloud architecture
                 consulting, I'm here to help bring your vision to life.
               </p>
-              <a href="mailto:pavan_2004it@hotmail.com" className="btn">
+              <a href="mailto:pavan@prag-matic.com" className="btn">
                 Send an Email <ArrowRight size={18} />
               </a>
             </div>
@@ -500,7 +500,7 @@ function App() {
             <a href="https://github.com/pktikkani" target="_blank" rel="noopener noreferrer">
               <Github size={20} />
             </a>
-            <a href="mailto:pavan_2004it@hotmail.com">
+            <a href="mailto:pavan@prag-matic.com">
               <Mail size={20} />
             </a>
           </div>
